@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "6.5.0"
+  version: "6.5.1"
 
 recipe:
   # Add -suite to work around <https://github.com/conda/conda-build/issues/3933>
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/p/pymc/pymc-${{ version }}.tar.gz
-  sha256: 23d7caf42297b4014f579c17faf23610c4ee6c8eec9bb1b71b2ed1739f856188
+  sha256: 0c2cdf574c9067879195db8af113b6955bfd01b380998d93df623c0a0f7a1786
 
 build:
   number: 0
